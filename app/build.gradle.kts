@@ -22,11 +22,11 @@ android {
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "io.github.jerahya.camheadtracker"
+        applicationId = "io.github.om13t.camheadtracker"
         minSdk = 24
         targetSdk = 34
-        versionCode = 1
-        versionName = "0.1"
+        versionCode = 2
+        versionName = "0.2-oled"
 
         ndk {
             abiFilters += "arm64-v8a"

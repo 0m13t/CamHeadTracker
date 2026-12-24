@@ -1,4 +1,7 @@
-# CamHeadTracker
+# CamHeadTracker OLED
+
+This is 0m13t’s fork of [CamHeadTracker](https://github.com/Jerahya/CamHeadTracker).
+It installs alongside the original app and keeps its settings separately.
 
 Head tracking with an Android phone's front camera. The app finds your face with
 MediaPipe, works out your head position and rotation (6DOF), and sends it over Wi-Fi as
@@ -16,8 +19,8 @@ pose to the game.
 
 ## Installing
 
-Download `CamHeadTracker-<version>.apk` from the
-[Releases](https://github.com/Jerahya/CamHeadTracker/releases) page and open it on the
+Download `CamHeadTracker-0.2-oled.apk` from the
+[fork releases](https://github.com/0m13t/CamHeadTracker/releases) page and open it on the
 phone. Android asks you to allow installing apps from that source (your browser or file
 manager) the first time. Newer releases install over older ones.
 

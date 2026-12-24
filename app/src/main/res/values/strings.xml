@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">CamHeadTracker</string>
+    <string name="app_name">CamHeadTracker OLED</string>
     <string name="licenses">Open-source licenses</string>
     <string name="close">Close</string>
 
